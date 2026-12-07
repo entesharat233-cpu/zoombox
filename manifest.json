@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Zoom Box",
+  "version": "1.0",
+  "description": "ذره‌بین دور نشانگر ماوس",
+  "permissions": ["activeTab", "scripting"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Zoom Box" },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": { "default": "Alt+Z" }
+    }
+  }
+}
